@@ -1,4 +1,5 @@
 .card {
   width: 18rem !important;
   border: 1px solid greenyellow;
+  margin: 12px;
 }
