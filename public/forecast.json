@@ -1,0 +1,27 @@
+[
+  {
+    "temperature": 28,
+    "weather": "sunny",
+    "wind": 12
+  },
+  {
+    "temperature": 22,
+    "weather": "cloudy",
+    "wind": 8
+  },
+  {
+    "temperature": 18,
+    "weather": "rainy",
+    "wind": 20
+  },
+  {
+    "temperature": 25,
+    "weather": "sunny",
+    "wind": 10
+  },
+  {
+    "temperature": 19,
+    "weather": "cloudy",
+    "wind": 15
+  }
+]
